@@ -1,0 +1,10 @@
+0 Baseball cap
+1 Beanie
+2 Fedora
+3 Beret
+4 Cowboy hat
+5 Bucket hat
+6 Visor hat
+7 Scapback hat
+8 Straw hat
+9 Turban
